@@ -49,3 +49,6 @@
 [submodule "vim/bundle/vim-polyglot"]
 	path = vim/bundle/vim-polyglot
 	url = https://github.com/vim-polyglot/vim-polyglot.git
+[submodule "vim/bundle/vim-claude-code"]
+	path = vim/bundle/vim-claude-code
+	url = https://github.com/rishi-opensource/vim-claude-code.git
